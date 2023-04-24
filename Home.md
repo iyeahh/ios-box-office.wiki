@@ -12,7 +12,7 @@ Welcome to the ios-box-office wiki!
 ### 💡 회의록
 |날짜|주제|회의록|
 |---|---|---|
-|23-04-24|모델 구현 및 API KEY|1차 회의|
+|23-04-24|모델 구현 및 API KEY|[1차 회의](https://github.com/iyeahh/ios-box-office/wiki/2021-04-24)|
 
 ### 💡 버그 리포트
 
