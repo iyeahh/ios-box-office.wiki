@@ -13,6 +13,7 @@ Welcome to the ios-box-office wiki!
 |날짜|주제|회의록|
 |---|---|---|
 |23-04-24|API KEY 발급 및 모델 구현|[1차 회의](https://github.com/iyeahh/ios-box-office/wiki/2023-04-24)|
+|23-04-27|Networking 및 URL 생성|[2차 회의](https://github.com/iyeahh/ios-box-office/wiki/2023-04-27)|
 
 ### 💡 버그 리포트
 
